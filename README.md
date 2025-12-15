@@ -1,65 +1,64 @@
-Calculadora Simples em HTML, CSS e JavaScript
-📌 Descrição do Projeto
+# 🧮 Calculadora JS 2025
 
-Este projeto consiste em uma calculadora funcional desenvolvida com HTML5, CSS3 e JavaScript, permitindo operações básicas como adição, subtração, multiplicação e divisão. A interface é intuitiva e responsiva, proporcionando uma experiência de uso agradável tanto em desktop quanto em dispositivos móveis.
+Este repositório contém uma **calculadora desenvolvida em JavaScript**, criada como exercício prático para consolidar conceitos de lógica de programação, manipulação do DOM e tratamento de eventos.
 
-A calculadora possui teclas interativas, tela de exibição de resultados e botões para limpar a tela, inserir decimais e calcular o resultado final.
+O projeto representa uma evolução em relação a calculadoras básicas, aplicando organização de código e estruturação clara.
 
-🎯 Funcionalidades
+---
 
-Operações básicas: +, −, ×, ÷
+## ⚙️ Funcionamento
 
-Botão AC: Limpa todos os valores e reinicia a calculadora
+A aplicação realiza operações matemáticas básicas a partir da interação do usuário com botões na interface.
 
-Entrada de números decimais
+Cada ação executa funções JavaScript responsáveis por:
+- Capturar valores
+- Armazenar operandos
+- Identificar a operação
+- Exibir o resultado final
 
-Interface responsiva com estilo moderno
+---
 
-Tela de exibição que atualiza em tempo real
+## 🧠 Conceitos Aplicados
 
-🛠 Tecnologias Utilizadas
+- Funções em JavaScript
+- Eventos de clique
+- Manipulação do DOM
+- Controle de estado da aplicação
+- Operações matemáticas básicas
 
-HTML5: Estrutura da calculadora
+---
 
-CSS3: Estilização moderna, layout flexível e design responsivo
+## 🗂 Estrutura do Projeto
 
-JavaScript: Lógica das operações, manipulação de eventos e atualização da tela
+📁 Calculadora_JS_2025
+│
+├── index.html # Estrutura da interface
+├── css/
+│ └── style.css # Estilos da calculadora
+├── js/
+│ └── script.js # Lógica da aplicação
+└── README.md
 
-⚙️ Estrutura do Projeto
-Calculadora/
-├─ index.html           # Página principal com a calculadora
-├─ assets/
-│  ├─ style.css         # Estilização da calculadora
-│  └─ script.js         # Lógica em JavaScript
-├─ README.md            # Documentação do projeto
+yaml
+Copiar código
 
-🚀 Como usar
+---
 
-Clone ou faça o download do projeto:
+## 🛠 Tecnologias Utilizadas
 
-git clone https://github.com/seu-usuario/Calculadora.git
+- HTML5
+- CSS3
+- JavaScript
+- Git e GitHub
 
+---
 
-Abra o arquivo index.html em qualquer navegador moderno.
+## 👤 Autor
 
-Utilize os botões para realizar cálculos simples.
+Desenvolvido por **Gregory Klaus**
 
-🎨 Design
+---
 
-Layout: Centralizado e organizado em grid flexível
+## 📄 Licença
 
-Cores: Fundo neutro e botões com cores diferenciadas para operadores e números
-
-Tipografia: Legível e limpa para facilitar a visualização dos números
-
-Interatividade: Efeitos de hover e clique nos botões
-
-🔧 Personalização
-
-Você pode personalizar a calculadora alterando:
-
-Cores dos botões e do fundo no CSS
-
-Tamanho da tela e dos botões para diferentes dispositivos
-
-Adicionar novas operações (como porcentagem, raiz quadrada, etc.) no JavaScript
+Projeto de uso **educacional e demonstrativo**.
